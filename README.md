@@ -18,6 +18,10 @@ you need a 64-bit windows 10 or 11 pc and version 0.1.1 or newer of the app.
 
 console saves can't be read, so nothing is marked by itself.
 
+**watch how to do it** (click the picture, 54 seconds, no sound, shows the whole map with the dlc):
+
+[![the app right after importing the map](import-data-demo.webp)](https://github.com/z3nghoul/rusted-ring-map-data/blob/main/import-data-demo.mp4)
+
 ## ✦ rights
 
 this is an unofficial fan project. it is not made, approved, licensed or supported by fromsoftware or bandai namco.
