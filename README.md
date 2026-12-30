@@ -21,7 +21,7 @@ console saves can't be read, so nothing is marked by itself.
 **how it looks** (54 seconds, shows the whole map with the dlc). for a sharper version,
 [download the video](https://github.com/z3nghoul/rusted-ring-map-data/raw/main/import-data-demo.mp4).
 
-![download the map, start the app, press Import a map, pick the zip, show everything without a save](import-data-demo.webp)
+![download the map, start the app, press Import a map, pick the zip, show everything without a save](import-animation.webp)
 
 ## ✦ rights
 
