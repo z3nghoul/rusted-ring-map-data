@@ -18,9 +18,10 @@ you need a 64-bit windows 10 or 11 pc and version 0.1.1 or newer of the app.
 
 console saves can't be read, so nothing is marked by itself.
 
-**watch how to do it** (click the picture, 54 seconds, no sound, shows the whole map with the dlc):
+**how it looks** (54 seconds, shows the whole map with the dlc). for a sharper version,
+[download the video](https://github.com/z3nghoul/rusted-ring-map-data/raw/main/import-data-demo.mp4).
 
-[![the app right after importing the map](import-data-demo.webp)](https://github.com/z3nghoul/rusted-ring-map-data/blob/main/import-data-demo.mp4)
+![download the map, start the app, press Import a map, pick the zip, show everything without a save](import-data-demo.webp)
 
 ## ✦ rights
 
