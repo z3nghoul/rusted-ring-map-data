@@ -8,7 +8,11 @@ from your own copy.
 
 you need a 64-bit windows 10 or 11 pc and version 0.1.1 or newer of the app.
 
-1. download the map data zip from [releases](https://github.com/z3nghoul/rusted-ring-map-data/releases), don't unpack it
+> [!IMPORTANT]
+> download the map from **[RELEASES](https://github.com/z3nghoul/rusted-ring-map-data/releases/latest)**. the green **Code** button
+> gives you only this readme, the app can't import it.
+
+1. download the map zip from [releases](https://github.com/z3nghoul/rusted-ring-map-data/releases/latest), not "Source code", and don't unpack it
 2. start the app and press **Import a map…**
 3. pick the zip, then press **Show everything without a save** and tick things off by hand
 
